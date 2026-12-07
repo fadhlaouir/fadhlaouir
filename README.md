@@ -1,32 +1,46 @@
 <div align="center">
 
-# Fadhlaoui Raed
+# Raed Fadhlaoui
 
-I build web apps, SaaS and AI tools that are clear, fast and easy to live with.<br>
-Small, reviewable changes. Real tests. Software that holds up in production.
+**Full Stack .NET Developer** · Québec, Canada
+
+C# · Angular · React · Node.js · SQL · Open source
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fadhlaouiraed/)
 &nbsp;[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@fadhlaouiraed/)
-&nbsp;[![X](https://img.shields.io/badge/@raed__fadhlaoui-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/raed_fadhlaoui)
+&nbsp;[![npm](https://img.shields.io/npm/dt/create-express-node-starter?style=flat-square&logo=npm&label=npm%20downloads&color=CB3837)](https://www.npmjs.com/package/create-express-node-starter)
 
 </div>
 
 ---
 
-### Open source
+I design, build and improve web applications, from understanding the need to running in production. I have 7+ years of experience across the public and private sectors, as a developer, team lead and mentor.
+
+*Je travaille en français et en anglais.*
+
+### What I work with
+
+| | |
+|---|---|
+| **Back end** | C#, .NET, Node.js, Express, REST APIs |
+| **Front end** | Angular, React, Next.js, TypeScript |
+| **Data** | SQL, Oracle, PostgreSQL, MongoDB |
+| **Quality** | Unit testing, code review, CI/CD |
+
+### Open source I maintain
 
 | Project | What it is |
 |---|---|
-| [**create-express-node-starter**](https://github.com/fadhlaouir/create-express-node-starter) | A secure Express 5 and MongoDB REST API in one command: authentication, uploads, API docs, tests, Docker and CI, with every template tested as you get it. `npx create-express-node-starter` |
-| [**express-node-starter**](https://github.com/fadhlaouir/express-node-starter) | The Express 5 starter behind it: JWT, roles, email confirmation, password reset, sessions that end when the account changes, and 43 integration tests that need no database |
-| [**mern-workshop**](https://github.com/fadhlaouir/mern-workshop) | A three-day training in full-stack web development with the MERN stack, ending in a hands-on CRUD project |
+| [**create-express-node-starter**](https://github.com/fadhlaouir/create-express-node-starter) | A secure Express 5 and MongoDB REST API in one command: `npx create-express-node-starter` |
+| [**express-node-starter**](https://github.com/fadhlaouir/express-node-starter) | The starter behind it: JWT, roles, email confirmation, password reset and integration tests that need no database |
+| [**mern-workshop**](https://github.com/fadhlaouir/mern-workshop) | A three-day MERN training, ending in a hands-on CRUD project |
 
-### Contributing upstream
+### Merged upstream
 
-In my free time, as a hobby and a challenge, I send focused fixes to open-source projects — IBM, Meta, Google, Avalonia, GitNexus and others. Each one is reproduced and kept to a single change, with a test wherever the project has a place for one.
+| Project | What I fixed |
+|---|---|
+| [IBM OpenAPI Validator](https://github.com/IBM/openapi-validator/pull/873) | File downloads were wrongly flagged as collections, and [Windows file paths](https://github.com/IBM/openapi-validator/pull/869) were not validated |
+| [XamlX](https://github.com/kekekeks/XamlX/pull/150), Avalonia's XAML compiler (C#) | Enum values with surrounding spaces were refused |
+| [GitNexus](https://github.com/abhigyanpatwari/GitNexus/pull/4116) | Its impact guide could drift from the real risk scores, so I added tests that keep them in step |
 
-**[Every contribution and where it stands →](CONTRIBUTIONS.md)**
-
-### How I work
-
-Understand the problem before writing code. Keep each change small enough to review. Prove it works, and say plainly what was not checked.
+**[See every contribution →](CONTRIBUTIONS.md)**
