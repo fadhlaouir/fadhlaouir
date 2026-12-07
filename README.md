@@ -2,9 +2,9 @@
 
 # Raed Fadhlaoui
 
-**Full Stack .NET Developer** · Québec, Canada
+**Full Stack Developer** · Québec, Canada
 
-C# · Angular · React · Node.js · SQL · Open source
+.NET · TypeScript · React · Angular · Node.js · Open source
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fadhlaouiraed/)
 &nbsp;[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@fadhlaouiraed/)
@@ -22,10 +22,11 @@ I design, build and improve web applications, from understanding the need to run
 
 | | |
 |---|---|
-| **Back end** | C#, .NET, Node.js, Express, REST APIs |
-| **Front end** | Angular, React, Next.js, TypeScript |
+| **Back end** | C#, .NET, TypeScript, Node.js, Express, REST APIs |
+| **Front end** | TypeScript, React, Angular, Next.js |
 | **Data** | SQL, Oracle, PostgreSQL, MongoDB |
 | **Quality** | Unit testing, code review, CI/CD |
+| **AI** | Generative AI applied to development |
 
 ### Open source I maintain
 
